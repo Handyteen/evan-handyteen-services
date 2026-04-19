@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Evan Services | Local Startup</title>
+
+<meta name="description" content="Affordable yard work, car cleaning, pet sitting, and home services in Aylmer Quebec. Reliable teen-run local business.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#0b0b0b;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+border-bottom:1px solid #222;
+z-index:999;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:800;
+}
+
+.logo-box{
+width:40px;
+height:40px;
+background:linear-gradient(45deg,red,green);
+border-radius:10px;
+animation:spin 6s linear infinite;
+}
+
+@keyframes spin{
+100%{transform:rotate(360deg)}
+}
+
+nav a{
+color:white;
+margin-left:18px;
+text-decoration:none;
+font-size:14px;
+}
+
+nav a:hover{color:green;}
+
+/* HERO */
+.hero{
+padding:140px 20px;
+text-align:center;
+background:radial-gradient(circle,#111,#000);
+}
+
+.hero h1{font-size:55px;}
+.hero span{color:green;}
+.hero p{color:#ccc;max-width:650px;margin:auto;}
+
+/* SECTIONS */
+section{padding:80px 50px;}
+
+h2{
+border-left:5px solid green;
+padding-left:10px;
+margin-bottom:20px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111;
+border:1px solid #222;
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{transform:scale(1.03);}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card-content{padding:15px;}
+.card h3{color:red;}
+
+/* PRICING */
+.pricing{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.price-box{
+flex:1;
+min-width:220px;
+background:#111;
+padding:20px;
+border-radius:12px;
+border:1px solid #222;
+transition:0.3s;
+}
+
+.price-box:hover{
+border-color:green;
+transform:translateY(-5px);
+}
+
+.price{
+font-size:22px;
+color:green;
+font-weight:bold;
+}
+
+/* BOOKING */
+input,select,textarea{
+width:100%;
+padding:12px;
+margin-top:10px;
+background:#000;
+border:1px solid #333;
+color:white;
+border-radius:8px;
+}
+
+.btn{
+padding:12px 18px;
+background:red;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.btn:hover{background:green;}
+
+/* REVIEWS */
+.review{
+background:#111;
+padding:20px;
+border-radius:12px;
+animation:fade 6s infinite;
+}
+
+@keyframes fade{
+0%{opacity:1}
+50%{opacity:0.6}
+100%{opacity:1}
+}
+
+/* CHATBOT */
+#chatbot{
+position:fixed;
+bottom:20px;
+right:20px;
+width:260px;
+background:#111;
+border:1px solid #333;
+border-radius:12px;
+overflow:hidden;
+}
+
+#chatHeader{
+background:green;
+padding:10px;
+font-weight:bold;
+}
+
+#chatBody{
+padding:10px;
+font-size:13px;
+color:#ccc;
+min-height:80px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:black;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<div class="logo-box"></div>
+Evan Services
+</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#book">Book</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Startup-Level <span>Local Services</span></h1>
+<p>Professional yard work, cleaning, pet care & home services in Aylmer Quebec.</p>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<div class="card-content">
+<h3>Yard Work</h3>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9">
+<div class="card-content">
+<h3>Car Cleaning</h3>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a">
+<div class="card-content">
+<h3>Pet Sitting</h3>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+<h2>Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-box">
+<h3>Yard Work</h3>
+<p class="price">$15+</p>
+<p>Raking, mowing, cleanup</p>
+</div>
+
+<div class="price-box">
+<h3>Car Cleaning</h3>
+<p class="price">$20+</p>
+<p>Interior + exterior detail</p>
+</div>
+
+<div class="price-box">
+<h3>Pet Care</h3>
+<p class="price">$30+</p>
+<p>Dogs & cats sitting</p>
+</div>
+
+</div>
+</section>
+
+<!-- BOOKING -->
+<section id="book">
+<h2>Book Service</h2>
+
+<select>
+<option>Select Service</option>
+<option>Yard Work</option>
+<option>Car Cleaning</option>
+<option>Pet Sitting</option>
+</select>
+
+<input type="date">
+<input type="time">
+<input placeholder="Name">
+<textarea placeholder="Details"></textarea>
+
+<button class="btn">Request Booking</button>
+<button class="btn">Stripe Checkout (Demo)</button>
+
+</section>
+
+<!-- REVIEWS -->
+<section>
+<h2>Reviews</h2>
+
+<div class="review" id="reviewBox">
+"Very reliable and professional!" ⭐⭐⭐⭐⭐
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Evan Services
+</footer>
+
+<!-- CHATBOT -->
+<div id="chatbot">
+<div id="chatHeader">AI Assistant</div>
+<div id="chatBody" id="bot">
+Hi! I can help you book a service 😊
+</div>
+</div>
+
+<script>
+
+let reviews=[
+"Very reliable and professional! ⭐⭐⭐⭐⭐",
+"Great work and very polite! ⭐⭐⭐⭐⭐",
+"Affordable and fast service! ⭐⭐⭐⭐⭐"
+];
+
+let i=0;
+setInterval(()=>{
+document.getElementById("reviewBox").innerText=reviews[i];
+i=(i+1)%reviews.length;
+},3000);
+
+</script>
+
+</body>
+</html>
